@@ -1,0 +1,5 @@
+class TechChoiceError(Exception): """Базовая ошибка приложения."""
+class ValidationError(TechChoiceError): """Неверные входные данные."""
+class AuthError(TechChoiceError): """Ошибка авторизации."""
+class MailError(TechChoiceError): """Ошибка отправки почты."""
+class DatabaseError(TechChoiceError): """Ошибка базы данных."""
